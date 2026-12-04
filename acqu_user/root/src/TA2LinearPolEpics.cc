@@ -1563,7 +1563,7 @@ void  TA2LinearPolEpics::enhFromParams(){
   fWeightHist->Reset("ICE");
 
 
-  for(Double_t j=par[THETA]-3.0*par[SIGMA];j<=par[THETA]+3.001*par[SIGMA];j+=(6.0*par[SIGMA])/THETASTEPS){
+  for(Double_t j=par[THETA]-3.0*par[SIGMA];j<=par[THETA]+3.001*par[SIGMA];j+=(6.0*par[SIGMA])/(Double_t)THETASTEPS){
     
     weight=TMath::Gaus(j,par[THETA],par[SIGMA]);   //get the weight from the gaussian
     weightSum+=weight;                             //add to sum      
@@ -1968,7 +1968,7 @@ void  TA2LinearPolEpics::enhFromParams(Double_t *par, Double_t edge){
   fWeightHist->Reset("ICE");
 
 
-  for(Double_t j=par[THETA]-3.0*par[SIGMA];j<=par[THETA]+3.001*par[SIGMA];j+=(6.0*par[SIGMA])/THETASTEPS){
+  for(Double_t j=par[THETA]-3.0*par[SIGMA];j<=par[THETA]+3.001*par[SIGMA];j+=(6.0*par[SIGMA])/(Double_t)THETASTEPS){
     
     weight=TMath::Gaus(j,par[THETA],par[SIGMA]);   //get the weight from the gaussian
     weightSum+=weight;                             //add to sum      

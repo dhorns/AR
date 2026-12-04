@@ -118,7 +118,7 @@ inline void TA2PlasticPID::Decode()
   // Run basic TA2Detector decode
   DecodeBasic();
   for(UInt_t n=0; n<fNelement; n++)
-    if((fTime[n]==EBufferEnd) || (fTime[n]==-1.0))
+    if((fTime[n]==(Double_t)EBufferEnd) || (fTime[n]==-1.0))
       fTime[n] = (Double_t)ENullHit;
 }
 

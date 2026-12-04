@@ -25,10 +25,10 @@ enum { EDSingleX=ESingleX, EDMultiX=EMultiX, EDSingleY=ESingleY,
        EDScalerX = EScalerX, EDRateX = ERateX};
 // Integer versions of above
 enum { EIntOffset = 1000 };
-enum { EISingleX=EDSingleX+EIntOffset, EIMultiX=EDMultiX+EIntOffset, 
-       EISingleY=EDSingleY+EIntOffset, EIMultiY=EDMultiY+EIntOffset,
-       EIMultiXY=EDMultiXY+EIntOffset, EIShapeX=EDShapeX+EIntOffset,
-       EIScalerX=EDScalerX+EIntOffset, EIRateX=EDRateX+EIntOffset};
+enum { EISingleX=(Int_t)EDSingleX+EIntOffset, EIMultiX=(Int_t)EDMultiX+EIntOffset, 
+       EISingleY=(Int_t)EDSingleY+EIntOffset, EIMultiY=(Int_t)EDMultiY+EIntOffset,
+       EIMultiXY=(Int_t)EDMultiXY+EIntOffset, EIShapeX=(Int_t)EDShapeX+EIntOffset,
+       EIScalerX=(Int_t)EDScalerX+EIntOffset, EIRateX=(Int_t)EDRateX+EIntOffset};
 template<class T> class TA2_N2V : public TObject
 {
   // Associate address of variable  and variable type

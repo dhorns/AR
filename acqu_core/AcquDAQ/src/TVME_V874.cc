@@ -114,7 +114,7 @@ TVME_V874::TVME_V874( Char_t* name, Char_t* file, FILE* log,
   fCtrl = NULL;                            // no control functions
   fType = EDAQ_ADC;                        // analogue to digital converter
   // Last "hard-wired" register
-  fNreg = EV874_IOutBuff + EV874_NOutBuff + 2;        
+  fNreg = (Int_t)EV874_IOutBuff + (Int_t)EV874_NOutBuff + 2;        
   fHardID = 0x0406;                        // Firmware ID read from hardware
   fNBits = 12;                             // 12-bit ADC
   fIsEnThresh = fIsEnOvFlow = kFALSE;      // default no suppress pedestal/oflow

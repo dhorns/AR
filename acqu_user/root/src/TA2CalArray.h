@@ -136,7 +136,7 @@ inline void TA2CalArray::Decode()
   Double_t Energy;
   for(UInt_t t=0; t<fNelem; t++)
   {
-    if((fTime[t]==EBufferEnd) || (fTime[t]==-1.0))
+    if((fTime[t]==(Double_t)EBufferEnd) || (fTime[t]==-1.0))
       fTime[t] = (Double_t)ENullHit;
 
     Element = (HitD2A_t*)fElement[t];

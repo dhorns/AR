@@ -204,7 +204,7 @@ void TVME_VUPROM_Moeller::PostInit( )
   // but not needed for analysis
   UInt_t rep = fNLeftChannels*fNPairsPerCh;
   // This is a filthy hack, but for now I can't think of better, jrma
-  Int_t ldoutB0 = EVUM_RAM_DOutB0 - EVUM_NMoellerScaler + 1;
+  Int_t ldoutB0 = (Int_t)EVUM_RAM_DOutB0 - (Int_t)EVUM_NMoellerScaler + 1;
   VUPROMMoellerReg[ldoutB0].repeat = rep;
   InitReg( VUPROMMoellerReg );
   // init the base class  
