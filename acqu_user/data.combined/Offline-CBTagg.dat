@@ -34,5 +34,5 @@ AnalysisSetup: Analysis-CBTagg.dat
 ##
 ## Set Server file
 #ServerSetup: Server/ServerOffline-CB-He4-2025.dat
-#ServerSetup: data/Server/ServerOffline-CB-He4-1file.dat
-ServerSetup: data/Server/ServerOffline-CB-Li6-1file.dat
+ServerSetup: data/Server/ServerOffline-CB-He4-1file.dat
+#ServerSetup: data/Server/ServerOffline-CB-Li6-1file.dat

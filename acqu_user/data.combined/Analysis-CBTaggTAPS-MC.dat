@@ -66,7 +66,7 @@ Period:  10000	root/macros/PeriodMacro.C	PeriodMacro()
 #EndFile:	EndFileMacro.C  EndFileMacro()
 #Finish:	root/macros/Finish.C	FinishBasic("ARout/CB/MC_He4_300MeV")
 #Finish:	root/macros/Finish.C	FinishBasic("ARout/CB/MC_He4_210MeV")
-Finish:	root/macros/Finish.C	FinishBasic("ARout/CB/MC_Li6_300MeV")
+Finish:	root/macros/Finish.C	FinishBasic("ARout/CB/MC_pi0_p_300MeV")
 #Finish:	root/macros/Finish.C	FinishBasic("ARout/CB/MC_Li7_300MeV")
 ##
 ########################################################################
