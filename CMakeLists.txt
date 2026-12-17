@@ -11,6 +11,10 @@ endif()
     
 include (cmake/settings.cmake)
 
+# Off (default): build only what acqu_user needs (acqu_core, OSCAR, a2display).
+# On: also build CaLib (calib_manager) and Tools/Worker.
+option(ACQU_FULL "Also build CaLib and Worker" OFF)
+
 message(STATUS "*** Build Type:      " ${CMAKE_BUILD_TYPE})
 message(STATUS "*** Compiler Flags:  " ${DEFAULT_COMPILE_FLAGS})
 message(STATUS "*** Install libs to: " ${LIBRARY_OUTPUT_PATH})
@@ -79,8 +83,10 @@ if(ACQU_DAQ)
   return()
 endif()
 
-# check for external CaLib
-if(DEFINED ENV{CALIB})
+# CaLib (calib_manager) is not needed by acqu_user: build it only on request
+if(NOT ACQU_FULL)
+  message(STATUS "*** Skipping CaLib and Worker (cmake -DACQU_FULL=On to build them)")
+elseif(DEFINED ENV{CALIB})
   message("-- Found external CaLib in " $ENV{CALIB})
 else()
   add_subdirectory(CaLib)

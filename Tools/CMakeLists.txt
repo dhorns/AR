@@ -7,7 +7,9 @@ if(ACQU_DAQ)
   return()
 endif()
 
-add_subdirectory(Worker)
+if(ACQU_FULL)  # not needed by acqu_user
+  add_subdirectory(Worker)
+endif()
 # check for external OSCAR
 if(NOT DEFINED ENV{OSCAR})
   add_subdirectory(OSCAR)
